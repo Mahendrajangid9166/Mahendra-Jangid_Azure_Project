@@ -1,0 +1,16 @@
+{
+	"name": "monuadfproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e30d7583-e02a-481d-8c57-51660ec0bc23",
+		"tenantId": "55ffc28d-f5a3-4deb-b292-addc505cb41d"
+	}
+}

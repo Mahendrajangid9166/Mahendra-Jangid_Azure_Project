@@ -1,0 +1,6 @@
+{
+	"name": "Monu-SelfHosted",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ls_onprem_file",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\monujangidfiles",
+			"userId": "systemname\\Mahendra jangid",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIzYWM4MzJhNC1jOGRmLTRkODgtOWQzOC1hNzY5YmVjNGU1MTEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Monu-SelfHosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
